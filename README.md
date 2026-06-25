@@ -1,0 +1,1 @@
+# do-shopify-product-image-seo-optimizer
